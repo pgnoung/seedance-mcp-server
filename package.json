@@ -1,0 +1,21 @@
+{
+  "name": "seedance-mcp-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "seedance-mcp-server": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Seedance MCP Server\" && node -e \"console.log('OK')\""
+  },
+  "keywords": ["mcp", "seedance", "bytedance", "ai-video", "xskill"],
+  "author": "pngoung",
+  "license": "MIT",
+  "description": "Custom MCP Server for Seedance 2.0 (ByteDance) AI Video Generation via xskill.ai API",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  }
+}
